@@ -1,0 +1,265 @@
+{
+  "name": "world-mineral-production",
+  "title": "World Mineral Production and Reserves by Country, 2024-2025 (USGS)",
+  "description": "China is the leading producer of 20 of the 38 critical-mineral commodities for which the US Geological Survey gives a world total and country figures, and of 35 of 75 commodities overall; it mines 69% of the world's rare earths and 78% of its graphite. Mine and refinery production, capacity and reserves by country for about 90 mineral commodities in 2024 and 2025, from the USGS Mineral Commodity Summaries 2026.",
+  "keywords": [
+    "minerals",
+    "critical minerals",
+    "mining",
+    "rare earths",
+    "lithium",
+    "cobalt",
+    "USGS",
+    "reserves"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "path": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+      "title": "Public domain (USGS-authored data, work of the US federal government)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Geological Survey, Mineral Commodity Summaries 2026 Data Release (National Minerals Information Center, 2026), doi:10.5066/P1WKQ63T",
+      "path": "https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "status": "structured",
+  "resources": [
+    {
+      "name": "mineral-statistics",
+      "path": "data/mineral-statistics.csv",
+      "title": "World production, capacity and reserves by country and mineral, 2024-2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "commodity",
+          "table",
+          "country",
+          "measure",
+          "detail",
+          "unit",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "commodity",
+            "type": "string",
+            "description": "Mineral commodity as USGS names it."
+          },
+          {
+            "name": "critical_mineral",
+            "type": "boolean",
+            "description": "true if on the 2025 US critical minerals list, as flagged by USGS."
+          },
+          {
+            "name": "table",
+            "type": "string",
+            "description": "The USGS table the row comes from, e.g. World Mine Production and Reserves."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Producing country, 'Other countries' or 'World total'."
+          },
+          {
+            "name": "measure",
+            "type": "string",
+            "description": "Production, Reserves or Capacity."
+          },
+          {
+            "name": "detail",
+            "type": "string",
+            "description": "What exactly is measured (mine production, refinery production, contained metal and so on), as USGS words it."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unit of the value, e.g. metric tons, thousand metric tons, kilograms, million carats."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year (2024 or 2025; 2025 figures are USGS estimates)."
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "The figure as a number; blank where USGS gives a code or word instead."
+          },
+          {
+            "name": "value_text",
+            "type": "string",
+            "description": "USGS's text where the value is not a number: W withheld to avoid disclosing company data, NA not available, — zero or negligible, ranges such as 330 - 390, bounds such as >2,000,000, words such as Large, s for small or XX for not applicable or cannot be calculated."
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "USGS notes on the row."
+          }
+        ]
+      }
+    },
+    {
+      "name": "leading-producers",
+      "path": "data/leading-producers.csv",
+      "title": "Leading producing country and its share of world production by mineral, 2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "commodity",
+          "detail",
+          "unit"
+        ],
+        "fields": [
+          {
+            "name": "commodity",
+            "type": "string",
+            "description": "Mineral commodity."
+          },
+          {
+            "name": "critical_mineral",
+            "type": "boolean",
+            "description": "On the 2025 US critical minerals list."
+          },
+          {
+            "name": "detail",
+            "type": "string",
+            "description": "What is measured."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unit."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year (2025, USGS estimates)."
+          },
+          {
+            "name": "leading_country",
+            "type": "string",
+            "description": "Country with the largest production among those USGS lists."
+          },
+          {
+            "name": "leading_country_production",
+            "type": "number",
+            "description": "Its production, in the unit given."
+          },
+          {
+            "name": "world_production",
+            "type": "number",
+            "description": "USGS world total, in the same unit (USGS rounds world totals, and leaves out output it withholds, such as some US production)."
+          },
+          {
+            "name": "leading_country_share",
+            "type": "number",
+            "description": "Leading country's production as a share of the world total. Per cent."
+          },
+          {
+            "name": "headline",
+            "type": "boolean",
+            "description": "true for the one measure per commodity shown in the chart: mine production where USGS gives it, otherwise the first measure listed. Commodities whose listed countries add up to less than half the world total are left out (talc, where much output is listed under other names)."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "leading-producers",
+      "title": "China is the top producer of 20 of the 38 critical-mineral commodities with USGS world and country figures",
+      "description": "Leading country's share of world production in 2025, per cent, for each commodity on the 2025 US critical minerals list where USGS gives a numeric world total and country figures (USGS Mineral Commodity Summaries 2026). Mine production where given, otherwise refinery, smelter or primary production.",
+      "resources": [
+        "leading-producers"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 620,
+        "transform": [
+          {
+            "filter": "(datum.critical_mineral === true || datum.critical_mineral == 'true') && (datum.headline === true || datum.headline == 'true')"
+          },
+          {
+            "calculate": "toNumber(datum.leading_country_share)",
+            "as": "share"
+          },
+          {
+            "calculate": "datum.leading_country == 'China' ? 'China' : 'Another country'",
+            "as": "Leader"
+          }
+        ],
+        "mark": {
+          "type": "bar"
+        },
+        "encoding": {
+          "y": {
+            "field": "commodity",
+            "type": "nominal",
+            "sort": "-x",
+            "axis": {
+              "title": null
+            }
+          },
+          "x": {
+            "field": "share",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                0,
+                100
+              ]
+            },
+            "axis": {
+              "title": "Leading country's share of world production, 2025 (%)"
+            }
+          },
+          "color": {
+            "field": "Leader",
+            "type": "nominal",
+            "title": "Leading producer",
+            "scale": {
+              "domain": [
+                "China",
+                "Another country"
+              ],
+              "range": [
+                "#111827",
+                "#9ca3af"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "commodity",
+              "title": "Mineral"
+            },
+            {
+              "field": "leading_country",
+              "title": "Leading producer"
+            },
+            {
+              "field": "share",
+              "type": "quantitative",
+              "format": ".0f",
+              "title": "Share of world production (%)"
+            },
+            {
+              "field": "detail",
+              "title": "Measure"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

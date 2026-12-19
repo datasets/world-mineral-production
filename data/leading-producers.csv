@@ -1,0 +1,83 @@
+commodity,critical_mineral,detail,unit,year,leading_country,leading_country_production,world_production,leading_country_share,headline
+Gallium,true,Primary production,kilograms,2025,China,900000,900000,100.0,true
+Mercury,false,Mine production,metric tons,2025,China,200,210,95.2,true
+Niobium (Columbium),true,Mine production,metric tons,2025,Brazil,104000,112000,92.9,true
+Bismuth,true,Refinery production,metric tons,2025,China,14000,16000,87.5,true
+Silicon,true,Silicon metal,thousand metric tons,2025,China,4000,4600,87.0,false
+Magnesium Metal,true,Smelter production,thousand metric tons,2025,China,950,1100,86.4,true
+Tellurium,true,Refinery production,metric tons,2025,China,800,1000,80.0,true
+Tungsten,true,Mine production,metric tons,2025,China,67000,85000,78.8,true
+Graphite (Natural),true,Mine production,metric tons,2025,China,1400000,1800000,77.8,true
+Vanadium,true,Mine production,metric tons,2025,China,82000,110000,74.5,true
+Cobalt,true,Mine production,metric tons,2025,Congo (Kinshasa),230000,310000,74.2,true
+Lime,false,Production,thousand metric tons,2025,China,310000,420000,73.8,true
+Platinum,true,Mine production: Platinum,kilograms,2025,South Africa,120000,170000,70.6,true
+Titanium Sponge Metal,true,Titanium sponge metal production,metric tons,2025,China,260000,370000,70.3,true
+Silicon,true,Ferrosilicon,thousand metric tons,2025,China,3500,5000,70.0,true
+Wollastonite,false,Mine production,metric tons,2025,China,600000,860000,69.8,true
+Rare Earths,true,Mine production,metric tons,2025,China,270000,390000,69.2,true
+Indium,true,Refinery production,metric tons,2025,China,760,1100,69.1,true
+Iodine,false,Mine production,metric tons,2025,Chile,23000,34000,67.6,true
+Nickel,true,Mine production,metric tons,2025,Indonesia,2600000,3900000,66.7,true
+Iron And Steel,false,Pig iron,million metric tons,2025,China,830,1300,63.8,true
+Soda Ash,false,Mine production: Natural,thousand metric tons,2025,United States,12000,19000,63.2,true
+Alumina,true,"Alumina, refinery production",thousand metric dry tons,2025,China,93000,150000,62.0,true
+Aluminum,true,Smelter production,thousand metric tons,2025,China,45000,74000,60.8,true
+Magnesium Compounds,false,Mine production,thousand metric tons,2025,China,12700,21000,60.5,true
+Fluorspar,true,Mine production,thousand metric tons,2025,China,6000,10000,60.0,true
+Strontium,false,Mine production,metric tons,2025,Iran,250000,450000,55.6,true
+Clays,false,Mine production: Fuller’s earth,thousand metric tons,2025,United States,2400,4400,54.5,false
+Beryllium,true,Mine production,metric tons,2025,United States,230,430,53.5,true
+Selenium,false,Refinery production,metric tons,2025,China,2000,3800,52.6,true
+Tantalum,true,Mine production,metric tons,2025,Congo (Kinshasa),1300,2500,52.0,true
+Iron And Steel,false,Raw steel,million metric tons,2025,China,980,1900,51.6,false
+Arsenic,true,"Production (arsenic trioxide, gross weight)",metric tons,2025,Peru,30000,61000,49.2,true
+Pumice And Pumicite,false,Mine production,thousand metric tons,2025,Turkey,9700,20000,48.5,true
+Copper,true,Refinery production,thousand metric tons,2025,China,14000,29000,48.3,false
+Garnet (Industrial),false,Mine production,metric tons,2025,Australia,350000,730000,47.9,true
+Bromine,false,Production,metric tons,2025,Israel,200000,430000,46.5,true
+Chromium,true,Mine production,thousand metric tons,2025,South Africa,23000,51000,45.1,true
+Cement,false,Cement production,thousand metric tons,2025,China,1700000,3800000,44.7,true
+Titanium Mineral Concentrates,true,Mine production: Rutile,thousand metric tons,2025,Australia,200,450,44.4,false
+Palladium,true,Mine production: Palladium,kilograms,2025,Russia,84000,190000,44.2,true
+Phosphate Rock,true,Mine production,thousand metric tons,2025,China,110000,250000,44.0,true
+Helium,false,Helium Production,million cubic meters,2025,United States,81,190,42.6,true
+Lead,true,Mine production,thousand metric tons,2025,China,1900,4500,42.2,true
+Diamond (Industrial),false,Mine production,million carats,2025,Russia,16,38,42.1,true
+Cadmium,false,Refinery production,metric tons,2025,China,9500,23000,41.3,true
+Manganese,true,Mine production,thousand metric tons,2025,South Africa,7600,20000,38.0,true
+Iron Ore,false,Mine production: Usable ore,thousand metric tons,2025,Australia,980000,2600000,37.7,true
+Iron Ore,false,Mine production: Iron content,thousand metric tons,2025,Australia,600000,1600000,37.5,false
+Molybdenum,false,Mine production,metric tons,2025,China,97000,260000,37.3,true
+Rhenium,true,Mine production,kilograms,2025,Chile,30000,81000,37.0,true
+Antimony,true,Mine production,metric tons,2025,China,40000,110000,36.4,true
+Vermiculite,false,Mine production,thousand metric tons,2025,South Africa,160,460,34.8,true
+Barite,true,Mine production,thousand metric tons,2025,India,3000,8700,34.5,true
+Bauxite,true,"Bauxite, mine production",thousand metric dry tons,2025,Guinea,150000,440000,34.1,true
+Titanium Mineral Concentrates,true,Mine production: Ilmenite,thousand metric tons,2025,China,3200,9400,34.0,true
+Zirconium,true,"Zirconium mineral concentrates, mine production (thousand metric tons, gross weight)",thousand metric tons,2025,Australia,400,1200,33.3,true
+Perlite,false,Production,thousand metric tons,2025,China,1500,4600,32.6,true
+Asbestos,false,Mine production,metric tons,2025,Russia,310000,960000,32.3,true
+Lithium,true,Mine production,metric tons,2025,Australia,92000,290000,31.7,true
+Zinc,true,Mine production,thousand metric tons,2025,China,4100,13000,31.5,true
+Nitrogen (Fixed)—Ammonia,false,Plant production,thousand metric tons,2025,China,49000,160000,30.6,true
+Potash,true,Mine production,thousand metric tons,2025,Canada,15000,49000,30.6,true
+Gemstones,false,Mine production,thousands of carats,2025,Russia,21000,69000,30.4,true
+Diatomite,false,Mine production,thousand metric tons,2025,United States,720,2500,28.8,true
+Sand And Gravel (Industrial),false,Mine production,thousand metric tons,2025,United States,120000,430000,27.9,true
+Tin,true,Mine production,metric tons,2025,China,71000,290000,24.5,true
+Mica (Natural),false,Mica (Scrap and flake): production,metric tons,2025,China,85000,350000,24.3,true
+Silver,true,Mine production,metric tons,2025,Mexico,6300,26000,24.2,true
+Copper,true,Mine production,thousand metric tons,2025,Chile,5300,23000,23.0,true
+Sulfur,false,"Production, all forms",thousand metric tons,2025,China,19000,84000,22.6,true
+Zeolites (Natural),false,Mine production,metric tons,2025,Slovakia,280000,1300000,21.5,true
+Salt,false,Mine production,thousand metric tons,2025,China,56000,270000,20.7,true
+Clays,false,Mine production: Bentonite,thousand metric tons,2025,United States,4100,20000,20.5,true
+Feldspar And Nepheline Syenite,false,Mine production,thousand metric tons,2025,India,6000,31000,19.4,true
+Clays,false,Mine production: Kaolin,thousand metric tons,2025,India,8400,50000,16.8,false
+Peat,false,Mine production,thousand metric tons,2025,Finland,2500,17000,14.7,true
+Neon,false,"Rare gases production, (million liters)",million liters,2025,United States,110,800,13.8,true
+Gypsum,false,Mine production,thousand metric tons,2025,United States,20000,160000,12.5,true
+Gold,false,Mine production,metric tons,2025,China,380,3300,11.5,true
+Krypton,false,"Rare gases production, (million liters)",million liters,2025,United States,1.5,110,1.4,true
+Xenon,false,"Rare gases production, (million liters)",million liters,2025,United States,0.1,12,0.8,true
