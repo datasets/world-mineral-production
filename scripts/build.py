@@ -65,6 +65,9 @@ def main():
         if listed < 0.5 * float(world[0]["value"]):
             continue  # countries listed under other labels (e.g. talc, where India's output is "steatite"): no fair ranking
         top = max(countries, key=lambda o: float(o["value"]))
+        other = sum(float(o["value"]) for o in rows if o["country"] == "Other countries" and o["value"])
+        if len(countries) == 1 and other > float(top["value"]):
+            continue  # only one country named and the rest lumped together (neon, krypton, xenon): the leader is not known
         detail = top["detail"]
         share = float(top["value"]) / float(world[0]["value"]) * 100
         lead.append([commodity, rows[0]["critical_mineral"], detail, unit, 2025, top["country"], top["value"], world[0]["value"], f"{share:.1f}"])

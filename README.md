@@ -1,4 +1,4 @@
-China is the leading producer of 20 of the 38 critical-mineral commodities for which the US Geological Survey gives a world total and country figures in 2025, and of 35 of 75 commodities overall. It mines 69% of the world's rare earths and 78% of its natural graphite, and produces nearly all of its primary gallium. This dataset gives mine and refinery production, production capacity and reserves by country for about 90 mineral commodities in 2024 and 2025, from the USGS Mineral Commodity Summaries 2026.
+China is the leading producer of 20 of the 38 critical-mineral commodities for which the US Geological Survey gives a world total and country figures in 2025, and of 35 of 72 commodities overall. It mines 69% of the world's rare earths and 78% of its natural graphite, and produces nearly all of its primary gallium. This dataset gives mine and refinery production, production capacity and reserves by country for about 90 mineral commodities in 2024 and 2025, from the USGS Mineral Commodity Summaries 2026.
 
 ## What stands out
 
@@ -9,7 +9,7 @@ China is the leading producer of 20 of the 38 critical-mineral commodities for w
 ## Data
 
 - `data/mineral-statistics.csv`: one row per mineral, country, measure and year (2024 and 2025): production, capacity or reserves as USGS reports them, with the unit, what exactly is measured, whether the mineral is on the 2025 US critical minerals list, and USGS's notes. Where USGS gives a code or word instead of a number (W for withheld company data, NA, a range or "Large"), it is kept as text and the number is left blank.
-- `data/leading-producers.csv`: for each mineral and measure with a numeric world total in 2025, the leading producing country and its share of world production. USGS reports some minerals in several forms (bauxite, alumina and aluminium; titanium concentrates and sponge metal), so commodities are counted as USGS lists them.
+- `data/leading-producers.csv`: for each mineral and measure with a numeric world total in 2025, the leading producing country and its share of world production. USGS reports some minerals in several forms (bauxite, alumina and aluminium; titanium concentrates and sponge metal), so commodities are counted as USGS lists them. Neon, krypton and xenon are left out: USGS names only the United States and puts the rest of the world, most of the output, under "Other countries".
 
 The 2025 figures are USGS estimates made early in 2026. World totals are rounded, so shares are approximate. Where a country's output is withheld (often the United States, marked W), USGS leaves it out of the world total, so that country cannot be ranked and shares are of the reported total. The United States' own production, trade and prices are in [us-mineral-statistics](https://datahub.io/core/us-mineral-statistics).
 
