@@ -2,7 +2,7 @@ China is the leading producer of 20 of the 38 critical-mineral commodities for w
 
 ## What stands out
 
-- **Some minerals come almost entirely from one country**: Brazil mines 93% of the world's niobium and Congo (Kinshasa) 74% of its cobalt.
+- **Some minerals come mostly from one country**: Brazil mines 93% of the world's niobium and Congo (Kinshasa) 74% of its cobalt.
 - **Lithium is more spread out**: Australia mined 92,000 tonnes in 2025, 32% of the world's 290,000 tonnes, ahead of China (62,000) and Chile (56,000).
 - **Where minerals are mined and where they are processed can differ**: Chile mines the most copper (23% of the world's mine output), while China refines the most (48% of refined copper).
 
